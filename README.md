@@ -1,19 +1,11 @@
 # English Heroes – Aser & Ayan
 
-A native Android learning app for Aser (age 7) and Ayan (age 5).
+Version 1.1 visual refresh.
 
-## Included
-- Separate child profiles and local saved progress.
-- 572 vocabulary entries with Arabic meanings, category labels, emojis and short example sentences.
-- Seven learning worlds, word cards, Android text-to-speech pronunciation, quizzes, stars, rewards and parent progress view.
-- Age-adjusted quiz length (5 questions for age 5; 8 for age 7).
-- GitHub Actions workflow that builds a debug APK.
+- Bright, child-friendly screens with colorful rounded cards and larger touch targets.
+- Separate Aser and Ayan profiles, age-aware quiz lengths, stars, and parent progress view.
+- Large offline picture assets for common animals and everyday vocabulary, plus animated picture entrances.
+- English word, Arabic meaning, example sentence, and text-to-speech pronunciation.
+- 572-word vocabulary bank remains bundled locally.
 
-## Build
-Open this project in Android Studio, or upload the project files to your GitHub repository and run **Actions → Build English Heroes APK**.
-Download the `English-Heroes-APK` artifact after the workflow succeeds.
-
-## Notes
-- Pronunciation uses the Android device's installed Text-to-Speech engine and English voice.
-- Progress is stored locally on the device. Uninstalling the app clears local progress.
-- This is a complete first release foundation; the word bank is bundled offline.
+Build with Android Gradle Plugin 8.7.3, Gradle 8.9, and JDK 17 using `gradle assembleDebug`.
