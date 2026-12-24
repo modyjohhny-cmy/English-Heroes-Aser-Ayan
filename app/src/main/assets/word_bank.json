@@ -1,0 +1,4006 @@
+[
+  {
+    "word": "cat",
+    "arabic": "قطة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is cat."
+  },
+  {
+    "word": "dog",
+    "arabic": "كلب",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is dog."
+  },
+  {
+    "word": "bird",
+    "arabic": "طائر",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is bird."
+  },
+  {
+    "word": "fish",
+    "arabic": "سمكة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is fish."
+  },
+  {
+    "word": "lion",
+    "arabic": "أسد",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is lion."
+  },
+  {
+    "word": "tiger",
+    "arabic": "نمر",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is tiger."
+  },
+  {
+    "word": "elephant",
+    "arabic": "فيل",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is elephant."
+  },
+  {
+    "word": "giraffe",
+    "arabic": "زرافة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is giraffe."
+  },
+  {
+    "word": "monkey",
+    "arabic": "قرد",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is monkey."
+  },
+  {
+    "word": "zebra",
+    "arabic": "حمار وحشي",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is zebra."
+  },
+  {
+    "word": "bear",
+    "arabic": "دب",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is bear."
+  },
+  {
+    "word": "rabbit",
+    "arabic": "أرنب",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is rabbit."
+  },
+  {
+    "word": "horse",
+    "arabic": "حصان",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is horse."
+  },
+  {
+    "word": "cow",
+    "arabic": "بقرة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is cow."
+  },
+  {
+    "word": "sheep",
+    "arabic": "خروف",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is sheep."
+  },
+  {
+    "word": "goat",
+    "arabic": "ماعز",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is goat."
+  },
+  {
+    "word": "chicken",
+    "arabic": "دجاجة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is chicken."
+  },
+  {
+    "word": "duck",
+    "arabic": "بطة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is duck."
+  },
+  {
+    "word": "frog",
+    "arabic": "ضفدع",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is frog."
+  },
+  {
+    "word": "turtle",
+    "arabic": "سلحفاة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is turtle."
+  },
+  {
+    "word": "snake",
+    "arabic": "ثعبان",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is snake."
+  },
+  {
+    "word": "crocodile",
+    "arabic": "تمساح",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is crocodile."
+  },
+  {
+    "word": "dolphin",
+    "arabic": "دلفين",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is dolphin."
+  },
+  {
+    "word": "whale",
+    "arabic": "حوت",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is whale."
+  },
+  {
+    "word": "shark",
+    "arabic": "قرش",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is shark."
+  },
+  {
+    "word": "octopus",
+    "arabic": "أخطبوط",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is octopus."
+  },
+  {
+    "word": "crab",
+    "arabic": "سلطعون",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is crab."
+  },
+  {
+    "word": "butterfly",
+    "arabic": "فراشة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is butterfly."
+  },
+  {
+    "word": "bee",
+    "arabic": "نحلة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is bee."
+  },
+  {
+    "word": "ant",
+    "arabic": "نملة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is ant."
+  },
+  {
+    "word": "spider",
+    "arabic": "عنكبوت",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is spider."
+  },
+  {
+    "word": "owl",
+    "arabic": "بومة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is owl."
+  },
+  {
+    "word": "eagle",
+    "arabic": "نسر",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is eagle."
+  },
+  {
+    "word": "parrot",
+    "arabic": "ببغاء",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is parrot."
+  },
+  {
+    "word": "penguin",
+    "arabic": "بطريق",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is penguin."
+  },
+  {
+    "word": "camel",
+    "arabic": "جمل",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is camel."
+  },
+  {
+    "word": "fox",
+    "arabic": "ثعلب",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is fox."
+  },
+  {
+    "word": "wolf",
+    "arabic": "ذئب",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is wolf."
+  },
+  {
+    "word": "deer",
+    "arabic": "غزال",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is deer."
+  },
+  {
+    "word": "hedgehog",
+    "arabic": "قنفذ",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is hedgehog."
+  },
+  {
+    "word": "kangaroo",
+    "arabic": "كنغر",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is kangaroo."
+  },
+  {
+    "word": "koala",
+    "arabic": "كوالا",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is koala."
+  },
+  {
+    "word": "panda",
+    "arabic": "باندا",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is panda."
+  },
+  {
+    "word": "hippo",
+    "arabic": "فرس النهر",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is hippo."
+  },
+  {
+    "word": "rhinoceros",
+    "arabic": "وحيد القرن",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is rhinoceros."
+  },
+  {
+    "word": "peacock",
+    "arabic": "طاووس",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is peacock."
+  },
+  {
+    "word": "swan",
+    "arabic": "بجعة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is swan."
+  },
+  {
+    "word": "turkey",
+    "arabic": "ديك رومي",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is turkey."
+  },
+  {
+    "word": "donkey",
+    "arabic": "حمار",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is donkey."
+  },
+  {
+    "word": "squirrel",
+    "arabic": "سنجاب",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is squirrel."
+  },
+  {
+    "word": "mouse",
+    "arabic": "فأر",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is mouse."
+  },
+  {
+    "word": "rat",
+    "arabic": "جرذ",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is rat."
+  },
+  {
+    "word": "hamster",
+    "arabic": "هامستر",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is hamster."
+  },
+  {
+    "word": "bat",
+    "arabic": "خفاش",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is bat."
+  },
+  {
+    "word": "camel calf",
+    "arabic": "حوار",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is camel calf."
+  },
+  {
+    "word": "puppy",
+    "arabic": "جرو",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is puppy."
+  },
+  {
+    "word": "kitten",
+    "arabic": "قطة صغيرة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is kitten."
+  },
+  {
+    "word": "puppet",
+    "arabic": "دمية",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is puppet."
+  },
+  {
+    "word": "seal",
+    "arabic": "فقمة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is seal."
+  },
+  {
+    "word": "walrus",
+    "arabic": "فظ",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is walrus."
+  },
+  {
+    "word": "flamingo",
+    "arabic": "فلامنجو",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is flamingo."
+  },
+  {
+    "word": "ostrich",
+    "arabic": "نعامة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is ostrich."
+  },
+  {
+    "word": "woodpecker",
+    "arabic": "نقّار الخشب",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is woodpecker."
+  },
+  {
+    "word": "crow",
+    "arabic": "غراب",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is crow."
+  },
+  {
+    "word": "pigeon",
+    "arabic": "حمامة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is pigeon."
+  },
+  {
+    "word": "sparrow",
+    "arabic": "عصفور",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is sparrow."
+  },
+  {
+    "word": "rooster",
+    "arabic": "ديك",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is rooster."
+  },
+  {
+    "word": "goose",
+    "arabic": "إوزة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is goose."
+  },
+  {
+    "word": "leopard",
+    "arabic": "فهد",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is leopard."
+  },
+  {
+    "word": "cheetah",
+    "arabic": "فهد سريع",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is cheetah."
+  },
+  {
+    "word": "jaguar",
+    "arabic": "يغور",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is jaguar."
+  },
+  {
+    "word": "panther",
+    "arabic": "نمر أسود",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is panther."
+  },
+  {
+    "word": "hyena",
+    "arabic": "ضبع",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is hyena."
+  },
+  {
+    "word": "moose",
+    "arabic": "أيل",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is moose."
+  },
+  {
+    "word": "elk",
+    "arabic": "أيل",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is elk."
+  },
+  {
+    "word": "beaver",
+    "arabic": "قندس",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is beaver."
+  },
+  {
+    "word": "otter",
+    "arabic": "قضاعة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is otter."
+  },
+  {
+    "word": "porcupine",
+    "arabic": "نيص",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is porcupine."
+  },
+  {
+    "word": "sloth",
+    "arabic": "كسلان",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is sloth."
+  },
+  {
+    "word": "lemur",
+    "arabic": "ليمور",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is lemur."
+  },
+  {
+    "word": "chimpanzee",
+    "arabic": "شمبانزي",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is chimpanzee."
+  },
+  {
+    "word": "gorilla",
+    "arabic": "غوريلا",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is gorilla."
+  },
+  {
+    "word": "orangutan",
+    "arabic": "إنسان الغاب",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is orangutan."
+  },
+  {
+    "word": "camel spider",
+    "arabic": "عنكبوت الجمل",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is camel spider."
+  },
+  {
+    "word": "firefly",
+    "arabic": "يراعة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is firefly."
+  },
+  {
+    "word": "ladybug",
+    "arabic": "دعسوقة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is ladybug."
+  },
+  {
+    "word": "grasshopper",
+    "arabic": "جرادة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is grasshopper."
+  },
+  {
+    "word": "caterpillar",
+    "arabic": "يرقة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is caterpillar."
+  },
+  {
+    "word": "moth",
+    "arabic": "عثة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is moth."
+  },
+  {
+    "word": "dragonfly",
+    "arabic": "يعسوب",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is dragonfly."
+  },
+  {
+    "word": "mosquito",
+    "arabic": "بعوضة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is mosquito."
+  },
+  {
+    "word": "fly",
+    "arabic": "ذبابة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is fly."
+  },
+  {
+    "word": "wasp",
+    "arabic": "دبور",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is wasp."
+  },
+  {
+    "word": "snail",
+    "arabic": "حلزون",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is snail."
+  },
+  {
+    "word": "slug",
+    "arabic": "بزاقة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is slug."
+  },
+  {
+    "word": "worm",
+    "arabic": "دودة",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is worm."
+  },
+  {
+    "word": "clam",
+    "arabic": "محار",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is clam."
+  },
+  {
+    "word": "oyster",
+    "arabic": "محار",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is oyster."
+  },
+  {
+    "word": "starfish",
+    "arabic": "نجم البحر",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is starfish."
+  },
+  {
+    "word": "seahorse",
+    "arabic": "فرس البحر",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is seahorse."
+  },
+  {
+    "word": "jellyfish",
+    "arabic": "قنديل البحر",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is jellyfish."
+  },
+  {
+    "word": "lobster",
+    "arabic": "كركند",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is lobster."
+  },
+  {
+    "word": "shrimp",
+    "arabic": "جمبري",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is shrimp."
+  },
+  {
+    "word": "squid",
+    "arabic": "حبار",
+    "category": "Animals",
+    "emoji": "🐾",
+    "example": "This is squid."
+  },
+  {
+    "word": "apple",
+    "arabic": "تفاحة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is apple."
+  },
+  {
+    "word": "banana",
+    "arabic": "موزة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is banana."
+  },
+  {
+    "word": "orange",
+    "arabic": "برتقالة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is orange."
+  },
+  {
+    "word": "grape",
+    "arabic": "عنب",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is grape."
+  },
+  {
+    "word": "strawberry",
+    "arabic": "فراولة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is strawberry."
+  },
+  {
+    "word": "watermelon",
+    "arabic": "بطيخ",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is watermelon."
+  },
+  {
+    "word": "lemon",
+    "arabic": "ليمون",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is lemon."
+  },
+  {
+    "word": "peach",
+    "arabic": "خوخ",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is peach."
+  },
+  {
+    "word": "pear",
+    "arabic": "كمثرى",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is pear."
+  },
+  {
+    "word": "pineapple",
+    "arabic": "أناناس",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is pineapple."
+  },
+  {
+    "word": "mango",
+    "arabic": "مانجو",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is mango."
+  },
+  {
+    "word": "cherry",
+    "arabic": "كرز",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is cherry."
+  },
+  {
+    "word": "kiwi",
+    "arabic": "كيوي",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is kiwi."
+  },
+  {
+    "word": "tomato",
+    "arabic": "طماطم",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is tomato."
+  },
+  {
+    "word": "potato",
+    "arabic": "بطاطس",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is potato."
+  },
+  {
+    "word": "carrot",
+    "arabic": "جزر",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is carrot."
+  },
+  {
+    "word": "cucumber",
+    "arabic": "خيار",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is cucumber."
+  },
+  {
+    "word": "onion",
+    "arabic": "بصل",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is onion."
+  },
+  {
+    "word": "corn",
+    "arabic": "ذرة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is corn."
+  },
+  {
+    "word": "broccoli",
+    "arabic": "بروكلي",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is broccoli."
+  },
+  {
+    "word": "lettuce",
+    "arabic": "خس",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is lettuce."
+  },
+  {
+    "word": "pepper",
+    "arabic": "فلفل",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is pepper."
+  },
+  {
+    "word": "cheese",
+    "arabic": "جبن",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is cheese."
+  },
+  {
+    "word": "egg",
+    "arabic": "بيضة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is egg."
+  },
+  {
+    "word": "rice",
+    "arabic": "أرز",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is rice."
+  },
+  {
+    "word": "pasta",
+    "arabic": "مكرونة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is pasta."
+  },
+  {
+    "word": "soup",
+    "arabic": "شوربة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is soup."
+  },
+  {
+    "word": "meat",
+    "arabic": "لحم",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is meat."
+  },
+  {
+    "word": "cake",
+    "arabic": "كعكة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is cake."
+  },
+  {
+    "word": "cookie",
+    "arabic": "بسكويت",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is cookie."
+  },
+  {
+    "word": "ice cream",
+    "arabic": "آيس كريم",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is ice cream."
+  },
+  {
+    "word": "honey",
+    "arabic": "عسل",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is honey."
+  },
+  {
+    "word": "jam",
+    "arabic": "مربى",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is jam."
+  },
+  {
+    "word": "yogurt",
+    "arabic": "زبادي",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is yogurt."
+  },
+  {
+    "word": "butter",
+    "arabic": "زبدة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is butter."
+  },
+  {
+    "word": "salt",
+    "arabic": "ملح",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is salt."
+  },
+  {
+    "word": "sugar",
+    "arabic": "سكر",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is sugar."
+  },
+  {
+    "word": "oil",
+    "arabic": "زيت",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is oil."
+  },
+  {
+    "word": "tea",
+    "arabic": "شاي",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is tea."
+  },
+  {
+    "word": "juice",
+    "arabic": "عصير",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is juice."
+  },
+  {
+    "word": "coffee",
+    "arabic": "قهوة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is coffee."
+  },
+  {
+    "word": "sandwich",
+    "arabic": "شطيرة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is sandwich."
+  },
+  {
+    "word": "pizza",
+    "arabic": "بيتزا",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is pizza."
+  },
+  {
+    "word": "burger",
+    "arabic": "برجر",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is burger."
+  },
+  {
+    "word": "dates",
+    "arabic": "تمر",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is dates."
+  },
+  {
+    "word": "nuts",
+    "arabic": "مكسرات",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is nuts."
+  },
+  {
+    "word": "oatmeal",
+    "arabic": "شوفان",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is oatmeal."
+  },
+  {
+    "word": "mushroom",
+    "arabic": "فطر",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is mushroom."
+  },
+  {
+    "word": "garlic",
+    "arabic": "ثوم",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is garlic."
+  },
+  {
+    "word": "beans",
+    "arabic": "فاصوليا",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is beans."
+  },
+  {
+    "word": "melon",
+    "arabic": "شمام",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is melon."
+  },
+  {
+    "word": "plum",
+    "arabic": "برقوق",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is plum."
+  },
+  {
+    "word": "apricot",
+    "arabic": "مشمش",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is apricot."
+  },
+  {
+    "word": "fig",
+    "arabic": "تين",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is fig."
+  },
+  {
+    "word": "coconut",
+    "arabic": "جوز الهند",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is coconut."
+  },
+  {
+    "word": "papaya",
+    "arabic": "بابايا",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is papaya."
+  },
+  {
+    "word": "avocado",
+    "arabic": "أفوكادو",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is avocado."
+  },
+  {
+    "word": "blueberry",
+    "arabic": "توت أزرق",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is blueberry."
+  },
+  {
+    "word": "raspberry",
+    "arabic": "توت العليق",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is raspberry."
+  },
+  {
+    "word": "blackberry",
+    "arabic": "توت أسود",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is blackberry."
+  },
+  {
+    "word": "celery",
+    "arabic": "كرفس",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is celery."
+  },
+  {
+    "word": "spinach",
+    "arabic": "سبانخ",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is spinach."
+  },
+  {
+    "word": "peas",
+    "arabic": "بازلاء",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is peas."
+  },
+  {
+    "word": "pumpkin",
+    "arabic": "قرع",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is pumpkin."
+  },
+  {
+    "word": "zucchini",
+    "arabic": "كوسة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is zucchini."
+  },
+  {
+    "word": "eggplant",
+    "arabic": "باذنجان",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is eggplant."
+  },
+  {
+    "word": "cauliflower",
+    "arabic": "قرنبيط",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is cauliflower."
+  },
+  {
+    "word": "cabbage",
+    "arabic": "كرنب",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is cabbage."
+  },
+  {
+    "word": "radish",
+    "arabic": "فجل",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is radish."
+  },
+  {
+    "word": "beetroot",
+    "arabic": "شمندر",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is beetroot."
+  },
+  {
+    "word": "olive",
+    "arabic": "زيتون",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is olive."
+  },
+  {
+    "word": "flour",
+    "arabic": "دقيق",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is flour."
+  },
+  {
+    "word": "bread",
+    "arabic": "خبز",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is bread."
+  },
+  {
+    "word": "toast",
+    "arabic": "توست",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is toast."
+  },
+  {
+    "word": "pancake",
+    "arabic": "فطيرة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is pancake."
+  },
+  {
+    "word": "waffle",
+    "arabic": "وافل",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is waffle."
+  },
+  {
+    "word": "cereal",
+    "arabic": "حبوب إفطار",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is cereal."
+  },
+  {
+    "word": "sausage",
+    "arabic": "نقانق",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is sausage."
+  },
+  {
+    "word": "beef",
+    "arabic": "لحم بقري",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is beef."
+  },
+  {
+    "word": "lamb",
+    "arabic": "لحم ضأن",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is lamb."
+  },
+  {
+    "word": "tuna",
+    "arabic": "تونة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is tuna."
+  },
+  {
+    "word": "salmon",
+    "arabic": "سلمون",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is salmon."
+  },
+  {
+    "word": "vanilla",
+    "arabic": "فانيليا",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is vanilla."
+  },
+  {
+    "word": "chocolate",
+    "arabic": "شوكولاتة",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is chocolate."
+  },
+  {
+    "word": "candy",
+    "arabic": "حلوى",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is candy."
+  },
+  {
+    "word": "popcorn",
+    "arabic": "فشار",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is popcorn."
+  },
+  {
+    "word": "pretzel",
+    "arabic": "بريتزل",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is pretzel."
+  },
+  {
+    "word": "cracker",
+    "arabic": "مقرمشات",
+    "category": "Food",
+    "emoji": "🍎",
+    "example": "This is cracker."
+  },
+  {
+    "word": "sun",
+    "arabic": "شمس",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is sun."
+  },
+  {
+    "word": "moon",
+    "arabic": "قمر",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is moon."
+  },
+  {
+    "word": "star",
+    "arabic": "نجمة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is star."
+  },
+  {
+    "word": "sky",
+    "arabic": "سماء",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is sky."
+  },
+  {
+    "word": "cloud",
+    "arabic": "سحابة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is cloud."
+  },
+  {
+    "word": "rain",
+    "arabic": "مطر",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is rain."
+  },
+  {
+    "word": "snow",
+    "arabic": "ثلج",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is snow."
+  },
+  {
+    "word": "wind",
+    "arabic": "رياح",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is wind."
+  },
+  {
+    "word": "storm",
+    "arabic": "عاصفة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is storm."
+  },
+  {
+    "word": "rainbow",
+    "arabic": "قوس قزح",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is rainbow."
+  },
+  {
+    "word": "tree",
+    "arabic": "شجرة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is tree."
+  },
+  {
+    "word": "flower",
+    "arabic": "زهرة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is flower."
+  },
+  {
+    "word": "leaf",
+    "arabic": "ورقة شجر",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is leaf."
+  },
+  {
+    "word": "grass",
+    "arabic": "عشب",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is grass."
+  },
+  {
+    "word": "forest",
+    "arabic": "غابة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is forest."
+  },
+  {
+    "word": "desert",
+    "arabic": "صحراء",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is desert."
+  },
+  {
+    "word": "river",
+    "arabic": "نهر",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is river."
+  },
+  {
+    "word": "lake",
+    "arabic": "بحيرة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is lake."
+  },
+  {
+    "word": "ocean",
+    "arabic": "محيط",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is ocean."
+  },
+  {
+    "word": "mountain",
+    "arabic": "جبل",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is mountain."
+  },
+  {
+    "word": "rock",
+    "arabic": "صخرة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is rock."
+  },
+  {
+    "word": "sand",
+    "arabic": "رمل",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is sand."
+  },
+  {
+    "word": "soil",
+    "arabic": "تربة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is soil."
+  },
+  {
+    "word": "seed",
+    "arabic": "بذرة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is seed."
+  },
+  {
+    "word": "plant",
+    "arabic": "نبات",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is plant."
+  },
+  {
+    "word": "earth",
+    "arabic": "الأرض",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is earth."
+  },
+  {
+    "word": "fire",
+    "arabic": "نار",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is fire."
+  },
+  {
+    "word": "water",
+    "arabic": "ماء",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is water."
+  },
+  {
+    "word": "air",
+    "arabic": "هواء",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is air."
+  },
+  {
+    "word": "ice",
+    "arabic": "جليد",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is ice."
+  },
+  {
+    "word": "light",
+    "arabic": "ضوء",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is light."
+  },
+  {
+    "word": "dark",
+    "arabic": "ظلام",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is dark."
+  },
+  {
+    "word": "heat",
+    "arabic": "حرارة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is heat."
+  },
+  {
+    "word": "cold",
+    "arabic": "بارد",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is cold."
+  },
+  {
+    "word": "hot",
+    "arabic": "ساخن",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is hot."
+  },
+  {
+    "word": "solid",
+    "arabic": "صلب",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is solid."
+  },
+  {
+    "word": "liquid",
+    "arabic": "سائل",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is liquid."
+  },
+  {
+    "word": "gas",
+    "arabic": "غاز",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is gas."
+  },
+  {
+    "word": "magnet",
+    "arabic": "مغناطيس",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is magnet."
+  },
+  {
+    "word": "battery",
+    "arabic": "بطارية",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is battery."
+  },
+  {
+    "word": "electricity",
+    "arabic": "كهرباء",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is electricity."
+  },
+  {
+    "word": "energy",
+    "arabic": "طاقة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is energy."
+  },
+  {
+    "word": "planet",
+    "arabic": "كوكب",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is planet."
+  },
+  {
+    "word": "space",
+    "arabic": "فضاء",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is space."
+  },
+  {
+    "word": "rocket",
+    "arabic": "صاروخ",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is rocket."
+  },
+  {
+    "word": "telescope",
+    "arabic": "تلسكوب",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is telescope."
+  },
+  {
+    "word": "microscope",
+    "arabic": "ميكروسكوب",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is microscope."
+  },
+  {
+    "word": "science",
+    "arabic": "علوم",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is science."
+  },
+  {
+    "word": "experiment",
+    "arabic": "تجربة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is experiment."
+  },
+  {
+    "word": "dinosaur",
+    "arabic": "ديناصور",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is dinosaur."
+  },
+  {
+    "word": "volcano",
+    "arabic": "بركان",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is volcano."
+  },
+  {
+    "word": "waterfall",
+    "arabic": "شلال",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is waterfall."
+  },
+  {
+    "word": "island",
+    "arabic": "جزيرة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is island."
+  },
+  {
+    "word": "valley",
+    "arabic": "وادي",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is valley."
+  },
+  {
+    "word": "cave",
+    "arabic": "كهف",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is cave."
+  },
+  {
+    "word": "beach",
+    "arabic": "شاطئ",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is beach."
+  },
+  {
+    "word": "pond",
+    "arabic": "بركة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is pond."
+  },
+  {
+    "word": "pondweed",
+    "arabic": "نبات مائي",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is pondweed."
+  },
+  {
+    "word": "coral",
+    "arabic": "مرجان",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is coral."
+  },
+  {
+    "word": "reef",
+    "arabic": "شعاب مرجانية",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is reef."
+  },
+  {
+    "word": "oxygen",
+    "arabic": "أكسجين",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is oxygen."
+  },
+  {
+    "word": "carbon",
+    "arabic": "كربون",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is carbon."
+  },
+  {
+    "word": "metal",
+    "arabic": "معدن",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is metal."
+  },
+  {
+    "word": "wood",
+    "arabic": "خشب",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is wood."
+  },
+  {
+    "word": "plastic",
+    "arabic": "بلاستيك",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is plastic."
+  },
+  {
+    "word": "glass",
+    "arabic": "زجاج",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is glass."
+  },
+  {
+    "word": "magnetism",
+    "arabic": "مغناطيسية",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is magnetism."
+  },
+  {
+    "word": "gravity",
+    "arabic": "جاذبية",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is gravity."
+  },
+  {
+    "word": "force",
+    "arabic": "قوة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is force."
+  },
+  {
+    "word": "motion",
+    "arabic": "حركة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is motion."
+  },
+  {
+    "word": "shadow",
+    "arabic": "ظل",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is shadow."
+  },
+  {
+    "word": "reflection",
+    "arabic": "انعكاس",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is reflection."
+  },
+  {
+    "word": "sound",
+    "arabic": "صوت",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is sound."
+  },
+  {
+    "word": "vibration",
+    "arabic": "اهتزاز",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is vibration."
+  },
+  {
+    "word": "weather",
+    "arabic": "طقس",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is weather."
+  },
+  {
+    "word": "climate",
+    "arabic": "مناخ",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is climate."
+  },
+  {
+    "word": "season",
+    "arabic": "فصل",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is season."
+  },
+  {
+    "word": "spring",
+    "arabic": "ربيع",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is spring."
+  },
+  {
+    "word": "summer",
+    "arabic": "صيف",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is summer."
+  },
+  {
+    "word": "autumn",
+    "arabic": "خريف",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is autumn."
+  },
+  {
+    "word": "winter",
+    "arabic": "شتاء",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is winter."
+  },
+  {
+    "word": "solar system",
+    "arabic": "النظام الشمسي",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is solar system."
+  },
+  {
+    "word": "comet",
+    "arabic": "مذنب",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is comet."
+  },
+  {
+    "word": "asteroid",
+    "arabic": "كويكب",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is asteroid."
+  },
+  {
+    "word": "astronaut",
+    "arabic": "رائد فضاء",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is astronaut."
+  },
+  {
+    "word": "crater",
+    "arabic": "فوهة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is crater."
+  },
+  {
+    "word": "root",
+    "arabic": "جذر",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is root."
+  },
+  {
+    "word": "stem",
+    "arabic": "ساق",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is stem."
+  },
+  {
+    "word": "branch",
+    "arabic": "غصن",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is branch."
+  },
+  {
+    "word": "bark",
+    "arabic": "لحاء",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is bark."
+  },
+  {
+    "word": "fruit",
+    "arabic": "ثمرة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is fruit."
+  },
+  {
+    "word": "cell",
+    "arabic": "خلية",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is cell."
+  },
+  {
+    "word": "body",
+    "arabic": "جسم",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is body."
+  },
+  {
+    "word": "heart",
+    "arabic": "قلب",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is heart."
+  },
+  {
+    "word": "brain",
+    "arabic": "مخ",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is brain."
+  },
+  {
+    "word": "lung",
+    "arabic": "رئة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is lung."
+  },
+  {
+    "word": "bone",
+    "arabic": "عظمة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is bone."
+  },
+  {
+    "word": "muscle",
+    "arabic": "عضلة",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is muscle."
+  },
+  {
+    "word": "blood",
+    "arabic": "دم",
+    "category": "Nature & science",
+    "emoji": "🔬",
+    "example": "This is blood."
+  },
+  {
+    "word": "hello",
+    "arabic": "مرحبًا",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is hello."
+  },
+  {
+    "word": "goodbye",
+    "arabic": "مع السلامة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is goodbye."
+  },
+  {
+    "word": "please",
+    "arabic": "من فضلك",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is please."
+  },
+  {
+    "word": "thank you",
+    "arabic": "شكرًا",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is thank you."
+  },
+  {
+    "word": "sorry",
+    "arabic": "آسف",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is sorry."
+  },
+  {
+    "word": "yes",
+    "arabic": "نعم",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is yes."
+  },
+  {
+    "word": "no",
+    "arabic": "لا",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is no."
+  },
+  {
+    "word": "friend",
+    "arabic": "صديق",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is friend."
+  },
+  {
+    "word": "family",
+    "arabic": "عائلة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is family."
+  },
+  {
+    "word": "home",
+    "arabic": "منزل",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is home."
+  },
+  {
+    "word": "school",
+    "arabic": "مدرسة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is school."
+  },
+  {
+    "word": "teacher",
+    "arabic": "معلّم",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is teacher."
+  },
+  {
+    "word": "student",
+    "arabic": "طالب",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is student."
+  },
+  {
+    "word": "book",
+    "arabic": "كتاب",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is book."
+  },
+  {
+    "word": "pencil",
+    "arabic": "قلم رصاص",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is pencil."
+  },
+  {
+    "word": "pen",
+    "arabic": "قلم",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is pen."
+  },
+  {
+    "word": "bag",
+    "arabic": "حقيبة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is bag."
+  },
+  {
+    "word": "chair",
+    "arabic": "كرسي",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is chair."
+  },
+  {
+    "word": "table",
+    "arabic": "طاولة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is table."
+  },
+  {
+    "word": "door",
+    "arabic": "باب",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is door."
+  },
+  {
+    "word": "window",
+    "arabic": "نافذة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is window."
+  },
+  {
+    "word": "bed",
+    "arabic": "سرير",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is bed."
+  },
+  {
+    "word": "room",
+    "arabic": "غرفة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is room."
+  },
+  {
+    "word": "kitchen",
+    "arabic": "مطبخ",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is kitchen."
+  },
+  {
+    "word": "bathroom",
+    "arabic": "حمام",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is bathroom."
+  },
+  {
+    "word": "milk",
+    "arabic": "حليب",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is milk."
+  },
+  {
+    "word": "breakfast",
+    "arabic": "إفطار",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is breakfast."
+  },
+  {
+    "word": "lunch",
+    "arabic": "غداء",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is lunch."
+  },
+  {
+    "word": "dinner",
+    "arabic": "عشاء",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is dinner."
+  },
+  {
+    "word": "spoon",
+    "arabic": "ملعقة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is spoon."
+  },
+  {
+    "word": "fork",
+    "arabic": "شوكة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is fork."
+  },
+  {
+    "word": "plate",
+    "arabic": "طبق",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is plate."
+  },
+  {
+    "word": "cup",
+    "arabic": "كوب",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is cup."
+  },
+  {
+    "word": "clothes",
+    "arabic": "ملابس",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is clothes."
+  },
+  {
+    "word": "shirt",
+    "arabic": "قميص",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is shirt."
+  },
+  {
+    "word": "shoes",
+    "arabic": "حذاء",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is shoes."
+  },
+  {
+    "word": "hat",
+    "arabic": "قبعة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is hat."
+  },
+  {
+    "word": "soap",
+    "arabic": "صابون",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is soap."
+  },
+  {
+    "word": "towel",
+    "arabic": "منشفة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is towel."
+  },
+  {
+    "word": "toothbrush",
+    "arabic": "فرشاة أسنان",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is toothbrush."
+  },
+  {
+    "word": "clock",
+    "arabic": "ساعة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is clock."
+  },
+  {
+    "word": "phone",
+    "arabic": "هاتف",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is phone."
+  },
+  {
+    "word": "computer",
+    "arabic": "كمبيوتر",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is computer."
+  },
+  {
+    "word": "toy",
+    "arabic": "لعبة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is toy."
+  },
+  {
+    "word": "ball",
+    "arabic": "كرة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is ball."
+  },
+  {
+    "word": "music",
+    "arabic": "موسيقى",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is music."
+  },
+  {
+    "word": "doctor",
+    "arabic": "طبيب",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is doctor."
+  },
+  {
+    "word": "nurse",
+    "arabic": "ممرضة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is nurse."
+  },
+  {
+    "word": "police officer",
+    "arabic": "شرطي",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is police officer."
+  },
+  {
+    "word": "chef",
+    "arabic": "طاهٍ",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is chef."
+  },
+  {
+    "word": "farmer",
+    "arabic": "مزارع",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is farmer."
+  },
+  {
+    "word": "pilot",
+    "arabic": "طيار",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is pilot."
+  },
+  {
+    "word": "driver",
+    "arabic": "سائق",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is driver."
+  },
+  {
+    "word": "artist",
+    "arabic": "فنان",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is artist."
+  },
+  {
+    "word": "singer",
+    "arabic": "مغنٍ",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is singer."
+  },
+  {
+    "word": "builder",
+    "arabic": "بنّاء",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is builder."
+  },
+  {
+    "word": "firefighter",
+    "arabic": "رجل إطفاء",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is firefighter."
+  },
+  {
+    "word": "scientist",
+    "arabic": "عالِم",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is scientist."
+  },
+  {
+    "word": "head",
+    "arabic": "رأس",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is head."
+  },
+  {
+    "word": "hair",
+    "arabic": "شعر",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is hair."
+  },
+  {
+    "word": "face",
+    "arabic": "وجه",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is face."
+  },
+  {
+    "word": "eye",
+    "arabic": "عين",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is eye."
+  },
+  {
+    "word": "ear",
+    "arabic": "أذن",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is ear."
+  },
+  {
+    "word": "nose",
+    "arabic": "أنف",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is nose."
+  },
+  {
+    "word": "mouth",
+    "arabic": "فم",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is mouth."
+  },
+  {
+    "word": "tooth",
+    "arabic": "سن",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is tooth."
+  },
+  {
+    "word": "tongue",
+    "arabic": "لسان",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is tongue."
+  },
+  {
+    "word": "neck",
+    "arabic": "رقبة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is neck."
+  },
+  {
+    "word": "shoulder",
+    "arabic": "كتف",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is shoulder."
+  },
+  {
+    "word": "arm",
+    "arabic": "ذراع",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is arm."
+  },
+  {
+    "word": "elbow",
+    "arabic": "كوع",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is elbow."
+  },
+  {
+    "word": "hand",
+    "arabic": "يد",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is hand."
+  },
+  {
+    "word": "finger",
+    "arabic": "إصبع",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is finger."
+  },
+  {
+    "word": "chest",
+    "arabic": "صدر",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is chest."
+  },
+  {
+    "word": "back",
+    "arabic": "ظهر",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is back."
+  },
+  {
+    "word": "stomach",
+    "arabic": "بطن",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is stomach."
+  },
+  {
+    "word": "leg",
+    "arabic": "ساق",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is leg."
+  },
+  {
+    "word": "knee",
+    "arabic": "ركبة",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is knee."
+  },
+  {
+    "word": "foot",
+    "arabic": "قدم",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is foot."
+  },
+  {
+    "word": "toe",
+    "arabic": "إصبع قدم",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is toe."
+  },
+  {
+    "word": "skin",
+    "arabic": "جلد",
+    "category": "Everyday & people",
+    "emoji": "🏠",
+    "example": "This is skin."
+  },
+  {
+    "word": "red",
+    "arabic": "أحمر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is red."
+  },
+  {
+    "word": "blue",
+    "arabic": "أزرق",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is blue."
+  },
+  {
+    "word": "yellow",
+    "arabic": "أصفر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is yellow."
+  },
+  {
+    "word": "green",
+    "arabic": "أخضر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is green."
+  },
+  {
+    "word": "purple",
+    "arabic": "بنفسجي",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is purple."
+  },
+  {
+    "word": "pink",
+    "arabic": "وردي",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is pink."
+  },
+  {
+    "word": "black",
+    "arabic": "أسود",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is black."
+  },
+  {
+    "word": "white",
+    "arabic": "أبيض",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is white."
+  },
+  {
+    "word": "brown",
+    "arabic": "بني",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is brown."
+  },
+  {
+    "word": "gray",
+    "arabic": "رمادي",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is gray."
+  },
+  {
+    "word": "circle",
+    "arabic": "دائرة",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is circle."
+  },
+  {
+    "word": "square",
+    "arabic": "مربع",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is square."
+  },
+  {
+    "word": "triangle",
+    "arabic": "مثلث",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is triangle."
+  },
+  {
+    "word": "rectangle",
+    "arabic": "مستطيل",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is rectangle."
+  },
+  {
+    "word": "oval",
+    "arabic": "بيضاوي",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is oval."
+  },
+  {
+    "word": "diamond",
+    "arabic": "مُعين",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is diamond."
+  },
+  {
+    "word": "cube",
+    "arabic": "مكعب",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is cube."
+  },
+  {
+    "word": "one",
+    "arabic": "واحد",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is one."
+  },
+  {
+    "word": "two",
+    "arabic": "اثنان",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is two."
+  },
+  {
+    "word": "three",
+    "arabic": "ثلاثة",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is three."
+  },
+  {
+    "word": "four",
+    "arabic": "أربعة",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is four."
+  },
+  {
+    "word": "five",
+    "arabic": "خمسة",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is five."
+  },
+  {
+    "word": "six",
+    "arabic": "ستة",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is six."
+  },
+  {
+    "word": "seven",
+    "arabic": "سبعة",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is seven."
+  },
+  {
+    "word": "eight",
+    "arabic": "ثمانية",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is eight."
+  },
+  {
+    "word": "nine",
+    "arabic": "تسعة",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is nine."
+  },
+  {
+    "word": "ten",
+    "arabic": "عشرة",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is ten."
+  },
+  {
+    "word": "eleven",
+    "arabic": "أحد عشر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is eleven."
+  },
+  {
+    "word": "twelve",
+    "arabic": "اثنا عشر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is twelve."
+  },
+  {
+    "word": "thirteen",
+    "arabic": "ثلاثة عشر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is thirteen."
+  },
+  {
+    "word": "fourteen",
+    "arabic": "أربعة عشر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is fourteen."
+  },
+  {
+    "word": "fifteen",
+    "arabic": "خمسة عشر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is fifteen."
+  },
+  {
+    "word": "sixteen",
+    "arabic": "ستة عشر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is sixteen."
+  },
+  {
+    "word": "seventeen",
+    "arabic": "سبعة عشر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is seventeen."
+  },
+  {
+    "word": "eighteen",
+    "arabic": "ثمانية عشر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is eighteen."
+  },
+  {
+    "word": "nineteen",
+    "arabic": "تسعة عشر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is nineteen."
+  },
+  {
+    "word": "twenty",
+    "arabic": "عشرون",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is twenty."
+  },
+  {
+    "word": "big",
+    "arabic": "كبير",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is big."
+  },
+  {
+    "word": "small",
+    "arabic": "صغير",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is small."
+  },
+  {
+    "word": "long",
+    "arabic": "طويل",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is long."
+  },
+  {
+    "word": "short",
+    "arabic": "قصير",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is short."
+  },
+  {
+    "word": "tall",
+    "arabic": "طويل",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is tall."
+  },
+  {
+    "word": "wide",
+    "arabic": "واسع",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is wide."
+  },
+  {
+    "word": "thin",
+    "arabic": "رفيع",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is thin."
+  },
+  {
+    "word": "thick",
+    "arabic": "سميك",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is thick."
+  },
+  {
+    "word": "first",
+    "arabic": "الأول",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is first."
+  },
+  {
+    "word": "last",
+    "arabic": "الأخير",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is last."
+  },
+  {
+    "word": "more",
+    "arabic": "أكثر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is more."
+  },
+  {
+    "word": "less",
+    "arabic": "أقل",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is less."
+  },
+  {
+    "word": "add",
+    "arabic": "يجمع",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is add."
+  },
+  {
+    "word": "subtract",
+    "arabic": "يطرح",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is subtract."
+  },
+  {
+    "word": "equal",
+    "arabic": "يساوي",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is equal."
+  },
+  {
+    "word": "half",
+    "arabic": "نصف",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is half."
+  },
+  {
+    "word": "pair",
+    "arabic": "زوج",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is pair."
+  },
+  {
+    "word": "pattern",
+    "arabic": "نمط",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is pattern."
+  },
+  {
+    "word": "number",
+    "arabic": "رقم",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is number."
+  },
+  {
+    "word": "count",
+    "arabic": "يعد",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is count."
+  },
+  {
+    "word": "zero",
+    "arabic": "صفر",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is zero."
+  },
+  {
+    "word": "thirty",
+    "arabic": "ثلاثون",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is thirty."
+  },
+  {
+    "word": "forty",
+    "arabic": "أربعون",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is forty."
+  },
+  {
+    "word": "fifty",
+    "arabic": "خمسون",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is fifty."
+  },
+  {
+    "word": "hundred",
+    "arabic": "مئة",
+    "category": "Colors, shapes & numbers",
+    "emoji": "🔢",
+    "example": "This is hundred."
+  },
+  {
+    "word": "run",
+    "arabic": "يجري",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is run."
+  },
+  {
+    "word": "walk",
+    "arabic": "يمشي",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is walk."
+  },
+  {
+    "word": "jump",
+    "arabic": "يقفز",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is jump."
+  },
+  {
+    "word": "swim",
+    "arabic": "يسبح",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is swim."
+  },
+  {
+    "word": "eat",
+    "arabic": "يأكل",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is eat."
+  },
+  {
+    "word": "drink",
+    "arabic": "يشرب",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is drink."
+  },
+  {
+    "word": "sleep",
+    "arabic": "ينام",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is sleep."
+  },
+  {
+    "word": "wake up",
+    "arabic": "يستيقظ",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is wake up."
+  },
+  {
+    "word": "read",
+    "arabic": "يقرأ",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is read."
+  },
+  {
+    "word": "write",
+    "arabic": "يكتب",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is write."
+  },
+  {
+    "word": "draw",
+    "arabic": "يرسم",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is draw."
+  },
+  {
+    "word": "paint",
+    "arabic": "يلون",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is paint."
+  },
+  {
+    "word": "sing",
+    "arabic": "يغني",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is sing."
+  },
+  {
+    "word": "dance",
+    "arabic": "يرقص",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is dance."
+  },
+  {
+    "word": "play",
+    "arabic": "يلعب",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is play."
+  },
+  {
+    "word": "laugh",
+    "arabic": "يضحك",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is laugh."
+  },
+  {
+    "word": "cry",
+    "arabic": "يبكي",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is cry."
+  },
+  {
+    "word": "think",
+    "arabic": "يفكر",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is think."
+  },
+  {
+    "word": "learn",
+    "arabic": "يتعلم",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is learn."
+  },
+  {
+    "word": "listen",
+    "arabic": "يستمع",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is listen."
+  },
+  {
+    "word": "speak",
+    "arabic": "يتكلم",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is speak."
+  },
+  {
+    "word": "look",
+    "arabic": "ينظر",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is look."
+  },
+  {
+    "word": "see",
+    "arabic": "يرى",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is see."
+  },
+  {
+    "word": "make",
+    "arabic": "يصنع",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is make."
+  },
+  {
+    "word": "build",
+    "arabic": "يبني",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is build."
+  },
+  {
+    "word": "open",
+    "arabic": "يفتح",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is open."
+  },
+  {
+    "word": "close",
+    "arabic": "يغلق",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is close."
+  },
+  {
+    "word": "happy",
+    "arabic": "سعيد",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is happy."
+  },
+  {
+    "word": "sad",
+    "arabic": "حزين",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is sad."
+  },
+  {
+    "word": "angry",
+    "arabic": "غاضب",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is angry."
+  },
+  {
+    "word": "scared",
+    "arabic": "خائف",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is scared."
+  },
+  {
+    "word": "excited",
+    "arabic": "متحمس",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is excited."
+  },
+  {
+    "word": "tired",
+    "arabic": "متعب",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is tired."
+  },
+  {
+    "word": "kind",
+    "arabic": "لطيف",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is kind."
+  },
+  {
+    "word": "brave",
+    "arabic": "شجاع",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is brave."
+  },
+  {
+    "word": "helpful",
+    "arabic": "متعاون",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is helpful."
+  },
+  {
+    "word": "careful",
+    "arabic": "حذر",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is careful."
+  },
+  {
+    "word": "strong",
+    "arabic": "قوي",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is strong."
+  },
+  {
+    "word": "gentle",
+    "arabic": "رفيق",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is gentle."
+  },
+  {
+    "word": "smile",
+    "arabic": "يبتسم",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is smile."
+  },
+  {
+    "word": "clap",
+    "arabic": "يصفق",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is clap."
+  },
+  {
+    "word": "wave",
+    "arabic": "يلوّح",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is wave."
+  },
+  {
+    "word": "clean",
+    "arabic": "ينظف",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is clean."
+  },
+  {
+    "word": "wash",
+    "arabic": "يغسل",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is wash."
+  },
+  {
+    "word": "brush",
+    "arabic": "يفرش",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is brush."
+  },
+  {
+    "word": "carry",
+    "arabic": "يحمل",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is carry."
+  },
+  {
+    "word": "throw",
+    "arabic": "يرمي",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is throw."
+  },
+  {
+    "word": "catch",
+    "arabic": "يمسك",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is catch."
+  },
+  {
+    "word": "cut",
+    "arabic": "يقطع",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is cut."
+  },
+  {
+    "word": "fold",
+    "arabic": "يطوي",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is fold."
+  },
+  {
+    "word": "share",
+    "arabic": "يشارك",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is share."
+  },
+  {
+    "word": "help",
+    "arabic": "يساعد",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is help."
+  },
+  {
+    "word": "choose",
+    "arabic": "يختار",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is choose."
+  },
+  {
+    "word": "find",
+    "arabic": "يجد",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is find."
+  },
+  {
+    "word": "hide",
+    "arabic": "يختبئ",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is hide."
+  },
+  {
+    "word": "seek",
+    "arabic": "يبحث",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is seek."
+  },
+  {
+    "word": "wait",
+    "arabic": "ينتظر",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is wait."
+  },
+  {
+    "word": "stop",
+    "arabic": "يتوقف",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is stop."
+  },
+  {
+    "word": "start",
+    "arabic": "يبدأ",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is start."
+  },
+  {
+    "word": "finish",
+    "arabic": "ينهي",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is finish."
+  },
+  {
+    "word": "remember",
+    "arabic": "يتذكر",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is remember."
+  },
+  {
+    "word": "forget",
+    "arabic": "ينسى",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is forget."
+  },
+  {
+    "word": "try",
+    "arabic": "يحاول",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is try."
+  },
+  {
+    "word": "win",
+    "arabic": "يفوز",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is win."
+  },
+  {
+    "word": "lose",
+    "arabic": "يخسر",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is lose."
+  },
+  {
+    "word": "rest",
+    "arabic": "يرتاح",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is rest."
+  },
+  {
+    "word": "travel",
+    "arabic": "يسافر",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is travel."
+  },
+  {
+    "word": "visit",
+    "arabic": "يزور",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is visit."
+  },
+  {
+    "word": "drive",
+    "arabic": "يقود",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is drive."
+  },
+  {
+    "word": "ride",
+    "arabic": "يركب",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is ride."
+  },
+  {
+    "word": "climb",
+    "arabic": "يتسلق",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is climb."
+  },
+  {
+    "word": "skip",
+    "arabic": "ينط",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is skip."
+  },
+  {
+    "word": "hop",
+    "arabic": "يقفز",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is hop."
+  },
+  {
+    "word": "roll",
+    "arabic": "يتدحرج",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is roll."
+  },
+  {
+    "word": "push",
+    "arabic": "يدفع",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is push."
+  },
+  {
+    "word": "pull",
+    "arabic": "يسحب",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is pull."
+  },
+  {
+    "word": "float",
+    "arabic": "يطفو",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is float."
+  },
+  {
+    "word": "sink",
+    "arabic": "يغوص",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is sink."
+  },
+  {
+    "word": "melt",
+    "arabic": "يذوب",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is melt."
+  },
+  {
+    "word": "freeze",
+    "arabic": "يتجمد",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is freeze."
+  },
+  {
+    "word": "mix",
+    "arabic": "يخلط",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is mix."
+  },
+  {
+    "word": "observe",
+    "arabic": "يلاحظ",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is observe."
+  },
+  {
+    "word": "discover",
+    "arabic": "يكتشف",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is discover."
+  },
+  {
+    "word": "invent",
+    "arabic": "يخترع",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is invent."
+  },
+  {
+    "word": "protect",
+    "arabic": "يحمي",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is protect."
+  },
+  {
+    "word": "recycle",
+    "arabic": "يعيد التدوير",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is recycle."
+  },
+  {
+    "word": "save",
+    "arabic": "يوفر",
+    "category": "Actions & feelings",
+    "emoji": "🎯",
+    "example": "This is save."
+  },
+  {
+    "word": "car",
+    "arabic": "سيارة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is car."
+  },
+  {
+    "word": "bus",
+    "arabic": "حافلة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is bus."
+  },
+  {
+    "word": "train",
+    "arabic": "قطار",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is train."
+  },
+  {
+    "word": "plane",
+    "arabic": "طائرة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is plane."
+  },
+  {
+    "word": "helicopter",
+    "arabic": "هليكوبتر",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is helicopter."
+  },
+  {
+    "word": "bicycle",
+    "arabic": "دراجة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is bicycle."
+  },
+  {
+    "word": "motorcycle",
+    "arabic": "دراجة نارية",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is motorcycle."
+  },
+  {
+    "word": "boat",
+    "arabic": "قارب",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is boat."
+  },
+  {
+    "word": "ship",
+    "arabic": "سفينة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is ship."
+  },
+  {
+    "word": "truck",
+    "arabic": "شاحنة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is truck."
+  },
+  {
+    "word": "taxi",
+    "arabic": "سيارة أجرة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is taxi."
+  },
+  {
+    "word": "ambulance",
+    "arabic": "إسعاف",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is ambulance."
+  },
+  {
+    "word": "fire engine",
+    "arabic": "سيارة إطفاء",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is fire engine."
+  },
+  {
+    "word": "road",
+    "arabic": "طريق",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is road."
+  },
+  {
+    "word": "bridge",
+    "arabic": "كوبري",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is bridge."
+  },
+  {
+    "word": "airport",
+    "arabic": "مطار",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is airport."
+  },
+  {
+    "word": "station",
+    "arabic": "محطة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is station."
+  },
+  {
+    "word": "park",
+    "arabic": "حديقة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is park."
+  },
+  {
+    "word": "zoo",
+    "arabic": "حديقة حيوان",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is zoo."
+  },
+  {
+    "word": "library",
+    "arabic": "مكتبة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is library."
+  },
+  {
+    "word": "hospital",
+    "arabic": "مستشفى",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is hospital."
+  },
+  {
+    "word": "shop",
+    "arabic": "متجر",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is shop."
+  },
+  {
+    "word": "market",
+    "arabic": "سوق",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is market."
+  },
+  {
+    "word": "restaurant",
+    "arabic": "مطعم",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is restaurant."
+  },
+  {
+    "word": "museum",
+    "arabic": "متحف",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is museum."
+  },
+  {
+    "word": "farm",
+    "arabic": "مزرعة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is farm."
+  },
+  {
+    "word": "city",
+    "arabic": "مدينة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is city."
+  },
+  {
+    "word": "village",
+    "arabic": "قرية",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is village."
+  },
+  {
+    "word": "country",
+    "arabic": "دولة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is country."
+  },
+  {
+    "word": "playground",
+    "arabic": "ملعب",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is playground."
+  },
+  {
+    "word": "slide",
+    "arabic": "زحليقة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is slide."
+  },
+  {
+    "word": "swing",
+    "arabic": "أرجوحة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is swing."
+  },
+  {
+    "word": "garage",
+    "arabic": "جراج",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is garage."
+  },
+  {
+    "word": "garage door",
+    "arabic": "باب الجراج",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is garage door."
+  },
+  {
+    "word": "hotel",
+    "arabic": "فندق",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is hotel."
+  },
+  {
+    "word": "office",
+    "arabic": "مكتب",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is office."
+  },
+  {
+    "word": "bank",
+    "arabic": "بنك",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is bank."
+  },
+  {
+    "word": "post office",
+    "arabic": "مكتب بريد",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is post office."
+  },
+  {
+    "word": "mosque",
+    "arabic": "مسجد",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is mosque."
+  },
+  {
+    "word": "church",
+    "arabic": "كنيسة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is church."
+  },
+  {
+    "word": "cinema",
+    "arabic": "سينما",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is cinema."
+  },
+  {
+    "word": "theater",
+    "arabic": "مسرح",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is theater."
+  },
+  {
+    "word": "stadium",
+    "arabic": "استاد",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is stadium."
+  },
+  {
+    "word": "swimming pool",
+    "arabic": "حمام سباحة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is swimming pool."
+  },
+  {
+    "word": "shopkeeper",
+    "arabic": "صاحب متجر",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is shopkeeper."
+  },
+  {
+    "word": "traffic light",
+    "arabic": "إشارة مرور",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is traffic light."
+  },
+  {
+    "word": "sidewalk",
+    "arabic": "رصيف",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is sidewalk."
+  },
+  {
+    "word": "traffic",
+    "arabic": "مرور",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is traffic."
+  },
+  {
+    "word": "helmet",
+    "arabic": "خوذة",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is helmet."
+  },
+  {
+    "word": "seat belt",
+    "arabic": "حزام أمان",
+    "category": "Places & transport",
+    "emoji": "🚗",
+    "example": "This is seat belt."
+  },
+  {
+    "word": "magic ball",
+    "arabic": "ball (magic)",
+    "category": "Extra practice",
+    "emoji": "⭐",
+    "example": "I see a magic ball."
+  }
+]
